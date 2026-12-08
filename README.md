@@ -4,4 +4,4 @@ My other forks of Core "ModularCoreBackend" and "ModularCoreLauncher" are requir
 
 **Planned Ideas So Far:**
 - Type in and apply hotfixes through the admin panel. (Change weapon stats, text, and other stuff.)
-- Redirect streamed media assets to a source that you can set yourself. (S13+ Custom vehicle radio, and play custom videos on Risky Reels & Party Royale big screen.)
+- Redirect streamed media assets to a source that you can set yourself. (Meaning S13+ Custom vehicle radio, and custom videos on the Risky Reels & Party Royale big screen.)
