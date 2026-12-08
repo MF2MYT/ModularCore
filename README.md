@@ -1,6 +1,6 @@
 **Modular Core** is my fork of Core V2 that adds things that aren't planned for the main branch.
 
-My own forks of the backend and launcher named "ModularCoreBackend" and "ModularCoreLauncher" will be required for everything to function correctly.
+My forks of the backend and launcher named "ModularCoreBackend" and "ModularCoreLauncher" will be required for everything to function correctly.
 
 **Planned Ideas So Far:**
 - Type in and apply hotfixes through the admin panel. (Change weapon stats, text, and other stuff.)
